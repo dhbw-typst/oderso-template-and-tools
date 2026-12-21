@@ -1,4 +1,4 @@
-#import "@preview/lilaq:0.6.0" as lq
+#import "@preview/lilaq:0.7.0" as lq
 #import "visualization-helpers.typ": typst-preview, boxplot-figure, heatmap-figure
 
 == Data-Driven Plots with lilaq
